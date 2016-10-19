@@ -9,6 +9,4 @@ To begin, you're first going to need all the dependencies to run Ave. Thankfully
 
 This will launch Ave, after installing all the required dependencies.
 
-For the next steps, you will need a text editor. [Atom](http://atom.io) is recommended, but others may be used.
-
-**to be done**
+At this point, you're free to make your changes and submit pull requests!
