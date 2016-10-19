@@ -26,4 +26,7 @@ For general information, it is advised to check this wiki for information pertai
 
 For other support, or if you'd rather not use IRC (though I'm not sure why, since that's what Ave is built around), please feel free to open a new issue on GitHub.
 
+**For assistance with _developing_ Ave, you are advised to read the [[Developing]] page.**  
+**For assistance with _running or using_ Ave, you are advised to read the [[Getting Started]] page.**
+
 [1]: https://raw.githubusercontent.com/Scratso/Ave/master/app/res/img/logo.png
