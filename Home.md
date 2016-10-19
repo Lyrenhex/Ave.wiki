@@ -9,7 +9,7 @@ As a combatant to this issue, Ave is designed not to support commands input into
 ### IRC Specification
 Ave intends, naturally, to conform to the IRC specification where possible. Having said that, however, it is an unrealistic expectation to hope that the entire IRC spec can be conformed to, especially when many IRC servers (including Freenode) violate the Specification’s rules (such as by supporting nicknames of a longer length than 9 characters). In the interest of supporting these server’s features, Ave will serve to attempt to find a neutral ground between specification rules and common IRC practice (with less emphasis on spec rules; complete support for the major IRC servers is Ave’s priority in circumstances in which the spec and reality contradict).
 
-## What is Ave's primary goals?
+## What are Ave's primary goals?
 - To create a fairly complete IRC client based upon the Electron framework.
 - To introduce a clean, intuitive, complete user interface to IRC based on Google's Material Design.
 - To use the values of free software to encourage and support collaborative efforts.
