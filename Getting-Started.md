@@ -11,6 +11,15 @@ At the time of writing (version 0.1), Ave doesn't have any installer builds (and
     - If on Windows, just run the Ave.exe file.
     - If on Linux, run the file named "Ave" with however you usually do so.
 
+For example, on Ubuntu x64, you can do (in the terminal):
+
+1. `wget http://ave-update.herokuapp.com/download/linux-x64 Ave-linux-x64`
+2. `dtrx Ave-linux-x64`
+3. `cd Ave-linux-x64`
+4. `chmod 777 Ave`
+5. `./Ave`
+6. Voila! Have fun.
+
 ## On Running
 
 When you run Ave, you'll be greeted with a Connection screen. Welcome to Ave! All you need to do here is to enter the IP address and port of the server you want to join, pick a nickname (this is what you will be known as on IRC - and it *can* be changed), enter a NickServ password if applicable (if you aren't sure what NickServ is, it's best to leave this blank,), and hit connect!
