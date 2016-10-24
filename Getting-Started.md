@@ -6,6 +6,7 @@ At the time of writing (version 0.1), Ave doesn't have any installer builds (and
 
 1. On http://ave-irc.pw, click the download button. This will open a save dialogue; save the file anywhere you want. This is the latest release of Ave.
     - *Note:* If you're running a Linux distro, then Ave might accidentally download a Windows .zip file. To rectify this (or if you're running a 64-bit Windows build), go to the [Releases page](https://github.com/Scratso/Ave/releases) and download the appropriate file.
+        - You could also download the file from http://ave-update.herokuapp.com/download/`os`, where `os` is your os in the form `os`-`arch`. For example, `linux-x64` or `windows-x64`. (x86 is default download for Windows, and armv7l is default for Linux).
 2. Extract the file to wherever you want (normally, people put this on their desktop).
 3. Run the file!
     - If on Windows, just run the Ave.exe file.
