@@ -13,11 +13,11 @@ At the time of writing (version 0.1), Ave doesn't have any installer builds (and
 
 For example, on Ubuntu x64, you can do (in the terminal):
 
-1. `wget http://ave-update.herokuapp.com/download/linux-x64 Ave-linux-x64`
-2. `dtrx Ave-linux-x64`
-3. `cd Ave-linux-x64`
-4. `chmod 777 Ave`
-5. `./Ave`
+1. `$ wget http://ave-update.herokuapp.com/download/linux-x64 Ave-linux-x64`
+2. `$ dtrx Ave-linux-x64`
+3. `$ cd Ave-linux-x64`
+4. `$ chmod 777 Ave`
+5. `$ ./Ave`
 6. Voila! Have fun.
 
 ## On Running
