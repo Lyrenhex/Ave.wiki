@@ -2,24 +2,33 @@
 
 ## Installation
 
-At the time of writing (version 0.1), Ave doesn't have any installer builds (and doesn't just yet have an auto-updater). Instead, Ave is distributed as a pre-release binary file.
+There are two methods of running Ave: a Windows installer, or a binary build. (On Windows, the installer is recommended (and default)).
+
+## Windows Installer
 
 1. On http://ave-irc.pw, click the download button. This will open a save dialogue; save the file anywhere you want. This is the latest release of Ave.
-    - *Note:* If you're running a Linux distro, then Ave might accidentally download a Windows .zip file. To rectify this (or if you're running a 64-bit Windows build), go to the [Releases page](https://github.com/Scratso/Ave/releases) and download the appropriate file.
-        - You could also download the file from http://ave-update.herokuapp.com/download/`os`, where `os` is your os in the form `os`-`arch`. For example, `linux-x64` or `windows-x64`. (x86 is default download for Windows, and armv7l is default for Linux).
+2. Run the .exe file.
+3. Wait a few minutes while Ave is installed. The installation process will open Ave for you; feel free to use (or just close) this as you wish.
+4. After 3 to 5 minutes, the installation should be complete and you should have desktop and start menu shortcuts. You can now launch Ave, as you would any other program.
+
+## Binary Builds (Non-Installer)
+
+1. On http://ave-irc.pw, click the download button. This will open a save dialogue; save the file anywhere you want. This is the latest release of Ave.
 2. Extract the file to wherever you want (normally, people put this on their desktop).
-3. Run the file!
+3. The folder you extracted it to should contain multiple folders now, with names such as "Ave-`operating system`-`architecture`". Go to the folder that describes your computer (eg, if on Windows x64, go to "Ave-win32-x64" rather than "Ave-win32-ia32").
+4. Run the file!
     - If on Windows, just run the Ave.exe file.
     - If on Linux, run the file named "Ave" with however you usually do so.
 
 For example, on Ubuntu x64, you can do (in the terminal):
 
-1. `$ wget http://ave-update.herokuapp.com/download/linux-x64 Ave-linux-x64`
-2. `$ dtrx Ave-linux-x64`
-3. `$ cd Ave-linux-x64`
-4. `$ chmod 777 Ave`
-5. `$ ./Ave`
-6. Voila! Have fun.
+1. `$ wget http://ave-update.herokuapp.com/download/linux Ave-linux`
+2. `$ dtrx Ave-linux`
+3. `$ cd Ave-linux`
+4. `$ cd Ave-linux-x64`
+5. `$ chmod 777 Ave`
+6. `$ ./Ave`
+7. Voila! Have fun.
 
 ## On Running
 
