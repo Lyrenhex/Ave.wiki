@@ -30,6 +30,7 @@ This event's payload object is thus:
     "port": the server port (also not dynamic) (integer),
     "password": the server password ("" if not set) (string)
   },
+  "user": the user's nickname (string),
   "errorCode": the error code returned from node-irc if applicable, else null (string / null)
 }
 ```
@@ -57,6 +58,30 @@ This event's payload object is thus:
   "channel": either the channel if a channel message, or the sender's nickname if a private message (string) (NOTICEs from the server are attributed to the "!sys" channel),
   "sender": the nickname of the sender (string) (NOTICEs from the server are attributed to the "[SERVER]" user) (for TOPICs, the sender is the user who set the topic),
   "content": the contents of the message (string),
+  "raw": the complete object returned by node-irc (https://node-irc.readthedocs.io/en/latest/API.html#'raw') (object)
+}
+```
+---
+### type 'namesList'
+This event is fired when we have a complete NAMES list.
+
+This event's payload object is thus:
+```
+{
+  "channel": the name of the channel of the names list (string),
+  "list": an array object, with each index being a user's nickname (string) with a value of "", "&", "@", or "~" (string)
+}
+```
+---
+### type 'user'
+This event is fired when a user JOINs, PARTs, QUITs, or changes their NICK.
+
+This event's payload object is thus:
+```
+{
+  "action": "join", "part", "quit", or "nick", respective of action (string),
+  "nickname": the user's nickname (string) OR a list of strings (length 2), index 0 being the old nick and 1 being the new nick (array), if the action was "nick",
+  "channel": the channel affected by this event (if the user QUIT (or changed NICK on) multiple channels, this event will actually be fired multiple times; once per channel) (string),
   "raw": the complete object returned by node-irc (https://node-irc.readthedocs.io/en/latest/API.html#'raw') (object)
 }
 ```
