@@ -26,7 +26,7 @@ This event is fired once the client has either:
 This event's payload object is thus:
 ```
 {
-  "status": "success" if connected, "fail" if failed, or "dropped" if connection lost,
+  "status": true if connected, false otherwise,
   "server": {
     "address": the server hostname (not dynamic),
     "port": the server port (also not dynamic),
