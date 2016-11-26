@@ -46,3 +46,17 @@ This event's payload object is thus:
   "raw": the complete object returned by node-irc (https://node-irc.readthedocs.io/en/latest/API.html#'raw') (object)
 }
 ```
+---
+### type 'message'
+This event is fired upon receipt of a PRIVMSG, NOTICE, ACTION, or upon the changing of a channel TOPIC.
+
+This event's payload object is thus:
+```
+{
+  "type": "text" if a PRIVMSG or NOTICE, "action" if an ACTION, or "topic" if a TOPIC change (string),
+  "channel": either the channel if a channel message, or the sender's nickname if a private message (string) (NOTICEs from the server are attributed to the "!sys" channel),
+  "sender": the nickname of the sender (string) (NOTICEs from the server are attributed to the "[SERVER]" user) (for TOPICs, the sender is the user who set the topic),
+  "content": the contents of the message (string),
+  "raw": the complete object returned by node-irc (https://node-irc.readthedocs.io/en/latest/API.html#'raw') (object)
+}
+```
