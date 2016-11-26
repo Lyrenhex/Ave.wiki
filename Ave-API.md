@@ -31,6 +31,7 @@ This event's payload object is thus:
     "address": the server hostname (not dynamic),
     "port": the server port (also not dynamic),
     "password": the server password ("" if not set)
-  }
+  },
+  "errorCode": the error code returned from node-irc if applicable, else null
 }
 ```
