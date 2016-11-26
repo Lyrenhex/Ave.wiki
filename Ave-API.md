@@ -14,9 +14,7 @@ All events are of the following form (in JSON):
 ```
 
 ## Events
-
 ### type 'connect'
-
 This event is fired once the client has either:
 
 - connected to the server, and the server has acknowledged the connection,
@@ -26,12 +24,25 @@ This event is fired once the client has either:
 This event's payload object is thus:
 ```
 {
-  "status": true if connected, false otherwise,
+  "status": true if connected, false otherwise (boolean),
   "server": {
-    "address": the server hostname (not dynamic),
-    "port": the server port (also not dynamic),
-    "password": the server password ("" if not set)
+    "address": the server hostname (not dynamic) (string),
+    "port": the server port (also not dynamic) (integer),
+    "password": the server password ("" if not set) (string)
   },
-  "errorCode": the error code returned from node-irc if applicable, else null
+  "errorCode": the error code returned from node-irc if applicable, else null (string / null)
+}
+```
+---
+### type 'ircError'
+This event is fired upon receipt of an error from the IRC server.
+
+This event's payload object is thus:
+```
+{
+  "code": the error code provided by node-irc (string),
+  "target": the channel / user that the error is regarding (string),
+  "description": a human-readable summary of the error (string),
+  "raw": the complete object returned by node-irc (https://node-irc.readthedocs.io/en/latest/API.html#'raw') (object)
 }
 ```
