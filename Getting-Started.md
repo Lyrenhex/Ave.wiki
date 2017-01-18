@@ -32,9 +32,11 @@ For example, on Ubuntu x64, you can do (in the terminal):
 
 ## On Running
 
-When you run Ave, you'll be greeted with a Connection screen. Welcome to Ave! All you need to do here is to enter the IP address and port of the server you want to join, pick a nickname (this is what you will be known as on IRC - and it *can* be changed), enter a NickServ password if applicable (if you aren't sure what NickServ is, it's best to leave this blank,), and hit connect!
+When you run Ave, you'll need to either create a FreeChat Project account, or sign in to an existing one. **If you have a Secret account, you have a FreeChat Project account, and may use that.**
 
-When you do so, Ave will make your life 1,000 times easier by saving your connection settings in a server profile! The next time you launch Ave, just click the "Existing Server Profiles" button, and then click the button that describes the connection you initiated last time. Then, hit connect. It's as simple as that!
+Then, you may set up a server connection by pressing the "+". All your servers will be saved to your account, along with connected channels, but may be edited and deleted at your leisure.
+
+(Ave and Secret data are tied to the same account, but stored in different sections of it.)
 
 ## Post Connection
 
